@@ -1,0 +1,14 @@
+C:\Users\10738.115\Desktop\past19\login\bin\Debug\net8.0\login.exe
+C:\Users\10738.115\Desktop\past19\login\bin\Debug\net8.0\login.deps.json
+C:\Users\10738.115\Desktop\past19\login\bin\Debug\net8.0\login.runtimeconfig.json
+C:\Users\10738.115\Desktop\past19\login\bin\Debug\net8.0\login.dll
+C:\Users\10738.115\Desktop\past19\login\bin\Debug\net8.0\login.pdb
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.AssemblyInfoInputs.cache
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.AssemblyInfo.cs
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.csproj.CoreCompileInputs.cache
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.dll
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\refint\login.dll
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.pdb
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\login.genruntimeconfig.cache
+C:\Users\10738.115\Desktop\past19\login\obj\Debug\net8.0\ref\login.dll
